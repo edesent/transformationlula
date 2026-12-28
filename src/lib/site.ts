@@ -207,7 +207,7 @@ const media = "https://subsplash.com/u/transformationchurch-ga/media";
  * count for a finished series; leave it off while a series is still running.
  */
 export const series: { title: string; note: string; img: string; url: string; messages?: number }[] = [
-  { title: "People Get Ready: Revelation", note: "Verse by verse through Revelation", img: "/series/revelation.jpg", url: `${media}/l/hn45gm4-revelation` },
+  { title: "People Get Ready: Revelation", note: "Verse by verse through Revelation", img: "/series/revelation-logo-wide.png", url: `${media}/l/hn45gm4-revelation` },
   { title: "Why Are We Here in Lula?", note: "Connect people with Jesus", img: "/series/why-are-we-here-in-lula.jpg", url: `${media}/l/96775vh-why-are-we-here-in-lula`, messages: 4 },
   { title: "Take It Up a Notch", note: "2 Peter 1:3–11", img: "/series/take-it-up-a-notch.jpg", url: `${media}/l/95sz832-take-it-up-a-notch`, messages: 2 },
   { title: "He Is Risen", note: "Easter", img: "/series/he-is-risen.jpg", url: `${media}/l/zp3mdzq-he-is-risen`, messages: 4 },
