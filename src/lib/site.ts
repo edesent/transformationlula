@@ -220,7 +220,7 @@ export const series: { title: string; note: string; img: string; url: string; me
 
 /** The most recent Sunday messages, newest first. Each links to its page on Subsplash. */
 export const recentSermons = [
-  { date: "Dec 27", title: "God’s Final Countdown", part: "Revelation, Part 19", speaker: "Rodney Harbison", url: `${media}/l/hn45gm4-revelation` },
+  { date: "Dec 27", title: "God’s Final Countdown", part: "Revelation, Part 19", speaker: "Rodney Harbison", url: "https://transformationchurch-ga.subspla.sh/8nfj86m" },
   { date: "Dec 13", title: "The Grapes of Wrath", part: "Revelation, Part 18", speaker: "Pastor Mike Dorough", url: `${media}/l/hn45gm4-revelation` },
   { date: "Nov 29", title: "Slaying the Dragon", part: "Revelation, Part 16", speaker: "Pastor Mike Dorough", url: `${media}/l/hn45gm4-revelation` },
   { date: "Nov 22", title: "The King Is Coming", part: "Revelation, Part 15", speaker: "Pastor Brad Thomas", url: `${media}/l/hn45gm4-revelation` },
