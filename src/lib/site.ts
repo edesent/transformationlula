@@ -220,11 +220,11 @@ export const series: { title: string; note: string; img: string; url: string; me
 
 /** The most recent Sunday messages, newest first. Each links to its page on Subsplash. */
 export const recentSermons = [
-  { date: "Oct 11", title: "Who Else Is Worthy", part: "Revelation, Part 9", speaker: "Pastor Mike Dorough", url: `${media}/d/4qdk2tt-part-9-who-else-is-worthy` },
-  { date: "Oct 4", title: "The Throne Is Still Occupied", part: "Revelation, Part 8", speaker: "Pastor Mike Dorough", url: `${media}/d/jzcp73m-part-8-the-throne-is-still-occupied` },
-  { date: "Sep 27", title: "Lukewarm or Lost", part: "Revelation, Part 7", speaker: "Pastor Mike Dorough", url: `${media}/d/vyfc3js-part-7-lukewarm-or-lost` },
-  { date: "Sep 20", title: "Wake Up, Church", part: "Revelation, Part 6", speaker: "Pastor Mike Dorough", url: `${media}/d/x63rbxq-part-6-wake-up-church` },
-  { date: "Sep 13", title: "Hold Fast", part: "Revelation, Part 5", speaker: "Pastor Brad Thomas", url: `${media}/d/6dk8fmg-part-5-hold-fast` },
+  { date: "Dec 27", title: "God’s Final Countdown", part: "Revelation, Part 19", speaker: "Rodney Harbison", url: `${media}/l/hn45gm4-revelation` },
+  { date: "Dec 13", title: "The Grapes of Wrath", part: "Revelation, Part 18", speaker: "Pastor Mike Dorough", url: `${media}/l/hn45gm4-revelation` },
+  { date: "Nov 29", title: "Slaying the Dragon", part: "Revelation, Part 16", speaker: "Pastor Mike Dorough", url: `${media}/l/hn45gm4-revelation` },
+  { date: "Nov 22", title: "The King Is Coming", part: "Revelation, Part 15", speaker: "Pastor Brad Thomas", url: `${media}/l/hn45gm4-revelation` },
+  { date: "Nov 15", title: "The Sweet and Bitter Truth", part: "Revelation, Part 14", speaker: "Pastor Mike Dorough", url: `${media}/l/hn45gm4-revelation` },
 ];
 
 /** Sunday messages on the church's YouTube channel, newest first. `youtube` is the video ID. */
